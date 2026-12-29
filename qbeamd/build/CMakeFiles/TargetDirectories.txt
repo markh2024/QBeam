@@ -1,0 +1,3 @@
+/home/mark/QtProjects/qbeam/qbeamd/build/CMakeFiles/qbeamd.dir
+/home/mark/QtProjects/qbeam/qbeamd/build/CMakeFiles/edit_cache.dir
+/home/mark/QtProjects/qbeam/qbeamd/build/CMakeFiles/rebuild_cache.dir
