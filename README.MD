@@ -9,6 +9,10 @@
 
 ---
 
+<p style="text-align: center">
+<img src="MainScreen.png" alt="Main Screen" width="800" height="600" style="display: block; margin: 0 auto" />
+</p>
+
 ## 1. Introduction
 
 QBeam is a desktop application designed to simplify the monitoring and deployment of website files between a local development environment and a live web server.
