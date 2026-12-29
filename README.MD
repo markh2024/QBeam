@@ -9,8 +9,8 @@
 
 ---
 
-<p style="text-align: center">
-<img src="MainScreen.png" alt="Main Screen" width="800" height="600" style="display: block; margin: 0 auto" />
+<p align="center">
+  <img src="MainScreen.png" alt="Main Screen" />
 </p>
 
 ## 1. Introduction
