@@ -1,4 +1,35 @@
-# QBeam – Website File Monitoring and Deployment
+# QBeam – Website File Monitoring and Deployment Not just a tool for web development, Think Further !! 
+
+### Keep reading 
+
+You are just about to find out just how many risks there are in that now very small world
+when engaging or transferring informations across the net or network IT or otherwise 
+
+### Question this in Depth
+
+"How many are being falsely accused and are now sitting inside due to issues hat could have
+been solved along time ago !!"
+
+Question management question the justice system , question the depth of investigations where failing to pay attention
+to fine detail, the number of backdoors into a networks, number of loopholes left wide open which are leading to 
+gross miscarriages of justice
+
+
+## The Tools that you never have when you need them most ## 
+
+Working on huge sites is hard enough without trying to remember which pages, which style sheets which images 
+you altered, created, adjusted and with this in mind and some 52 pages of pure pure php, database creation 
+css, JavaScript and just about every technology that you will use even with Artificial intelligence you will still
+struggle like mad to commit to memory
+
+All of this plus code (Hard enough as it stands  even with .I is why I have created these tools written in QT C++ 
+
+This is an invaluable asset to have over and above which you can also use to detect network alterations of files by users 
+when permissions have been denied 
+
+
+
+
 
 **Project:** Elite Services  
 **Application:** QBeam  
